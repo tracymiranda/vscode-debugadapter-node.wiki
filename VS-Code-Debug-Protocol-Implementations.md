@@ -4,7 +4,7 @@ Name                                                                            
 [C#](https://marketplace.visualstudio.com/items?itemName=ms-vscode.csharp)                |[@gregg-miskelly](https://github.com/gregg-miskelly)|Microsoft| [OmniSharp/omnisharp-vscode](https://github.com/OmniSharp/omnisharp-vscode)
 [Cordova Tools](https://marketplace.visualstudio.com/items?itemName=vsmobile.cordova-tools)|[@MSLaguana](https://github.com/MSLaguana)     |Microsoft    |
 [Dart Code](https://marketplace.visualstudio.com/items?itemName=DanTup.dart-code)|[@DanTup](https://github.com/DanTup) [@devoncarew](https://github.com/devoncarew)|| [Dart-Code/Dart-Code](https://github.com/Dart-Code/Dart-Code)
-[Debug](https://marketplace.visualstudio.com/items?itemName=webfreak.debug)               |[@WebFreak001](https://github.com/WebFreak001)  |
+[Native Debug (gdb/lldb)](https://marketplace.visualstudio.com/items?itemName=webfreak.debug)               |[@WebFreak001](https://github.com/WebFreak001)  |[WebFreak001/code-debug](https://github.com/WebFreak001/code-debug)
 [Debugger for Chrome](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome)|[@roblourens](https://github.com/roblourens)|Microsoft|[Microsoft/vscode-chrome-debug](https://github.com/microsoft/vscode-chrome-debug)
 [Debugger for Edge](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-edge)|[@andysterland](https://github.com/andysterland)|Microsoft|
 [Debugger for Firefox](https://marketplace.visualstudio.com/items?itemName=hbenl.vscode-firefox-debug)|[@hbenl](https://github.com/hbenl)  |             |
